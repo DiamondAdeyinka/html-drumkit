@@ -1,0 +1,74 @@
+html{
+    background-color: rgb(2, 47, 66);
+    text-align: center;
+    
+}
+h1{
+    margin: 50px;
+    margin-top: 50px;
+    font-size: 80px;
+    font-family: "UnifrakturMaguntia", cursive;
+    font-weight: 400;
+    font-style: normaaliceblue;
+
+}
+
+
+
+
+.container{
+    display: inline-block;
+    align-content: center;
+    justify-content: center;
+    
+}
+.test{
+    height: 50px;
+    color: rgb(1, 46, 40);
+    margin-top: 50px;
+    font-size: 35px;
+    font-weight: bold;
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+}
+
+.whatever{
+    box-shadow: 0 3px 4px 0 #DBEDF3;
+    opacity: 0.5;
+}
+
+.w{
+    background-image: url("images/crash.png");
+}
+
+.a{
+    background-image: url("images/kick.png");
+}
+
+.s{
+    background-image: url("images/snare.png");
+}
+
+.d{
+    background-image: url("images/tom1.png");
+}
+
+.j{
+    background-image: url("images/tom2.png");
+}
+
+.k{
+    background-image: url("images/tom3.png");
+}
+
+.l{
+    background-image: url("images/tom4.png");
+}
+.jay{
+    margin-top: 10px;
+}
+footer{
+    margin-top: 50px;
+    color: white;
+}
